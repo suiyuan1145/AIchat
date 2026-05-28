@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.env
+models/
+logs/
+*.log
+
+# Local clones / reference projects
+AIchat02_tmp/
+DOTA1.0/
+system02_repo_git_backup/
+
+# Frontend dependencies and build outputs
+node_modules/
+dist/
+
+# Java build outputs
+target/
+
+# Local MySQL runtime data
+mysql-data/
+mysql-tmp/
+mysql-local.ini

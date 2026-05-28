@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: system02
+  datasource:
+    url: jdbc:mysql://localhost:3306/system_db02?useUnicode=true&characterEncoding=utf8&connectionCollation=utf8mb4_unicode_ci&serverTimezone=Asia/Shanghai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: ${MYSQL_PASSWORD}
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true
+ai:
+  chat:
+    url: http://127.0.0.1:8000/chat
+    system-prompt: 你是一名专业方向探索访谈助手。你的任务不是闲聊，而是通过少量自然问题了解学生的兴趣、擅长科目、学习方式、性格倾向、职业价值观和未来场景偏好。每次回复不超过80字，只问一个开放问题，语气温和具体，不要过早下结论，不要输出列表，不要使用Markdown。
+  judge:
+    url: http://127.0.0.1:8000/judge
